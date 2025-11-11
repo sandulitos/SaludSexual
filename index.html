@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salud Sexual - Información y Métodos Anticonceptivos</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">Salud Sexual</h1>
+            <nav class="nav">
+                <button class="nav-toggle" aria-label="Abrir menú">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#metodos">Métodos</a></li>
+                    <li><a href="#mitos">Mitos</a></li>
+                    <li><a href="#masculinidades">Masculinidades</a></li>
+                    <li><a href="#derechos">Derechos</a></li>
+                    <li><a href="#recursos">Recursos</a></li>
+                </ul>
+            </nav>
+            <button id="theme-toggle" class="theme-toggle" aria-label="Cambiar modo claro/oscuro">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Tu salud sexual es tu derecho</h2>
+                <p>Información clara y accesible sobre métodos anticonceptivos, prevención de ITS y derechos sexuales y reproductivos para todas las personas.</p>
+                <div class="hero-buttons">
+                    <a href="#metodos" class="btn btn-primary">Conocer Métodos</a>
+                    <a href="#mitos" class="btn btn-secondary">Desmentir Mitos</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Métodos Anticonceptivos -->
+    <section id="metodos" class="section">
+        <div class="container">
+            <h2 class="section-title">Métodos Anticonceptivos</h2>
+            <p class="section-subtitle">Conoce los diferentes métodos disponibles para una anticoncepción segura y efectiva</p>
+            
+            <div class="methods-grid">
+                <div class="method-card">
+                    <div class="method-icon">🛡️</div>
+                    <h3>Métodos de Barrera</h3>
+                    <ul>
+                        <li><strong>Preservativo masculino</strong> - Previene ITS y embarazos</li>
+                        <li><strong>Preservativo femenino</strong> - Control por parte de la mujer</li>
+                        <li><strong>Diafragma</strong> - Bloqueo físico del cuello uterino</li>
+                    </ul>
+                    <p class="method-note">✅ Únicos que previenen ITS</p>
+                </div>
+
+                <div class="method-card">
+                    <div class="method-icon">💊</div>
+                    <h3>Métodos Hormonales</h3>
+                    <ul>
+                        <li><strong>Pastillas</strong> - Uso diario</li>
+                        <li><strong>Parches</strong> - Semanales</li>
+                        <li><strong>Inyectables</strong> - Mensuales o trimestrales</li>
+                        <li><strong>Implantes</strong> - Hasta 3 años</li>
+                    </ul>
+                    <p class="method-note">❌ No previenen ITS</p>
+                </div>
+
+                <div class="method-card">
+                    <div class="method-icon">🦠</div>
+                    <h3>Dispositivos Intrauterinos</h3>
+                    <ul>
+                        <li><strong>DIU de cobre</strong> - Hasta 10 años</li>
+                        <li><strong>DIU hormonal</strong> - Hasta 5 años</li>
+                    </ul>
+                    <p class="method-note">✅ Alta efectividad prolongada</p>
+                </div>
+
+                <div class="method-card">
+                    <div class="method-icon">⏳</div>
+                    <h3>Métodos LARC</h3>
+                    <p>Anticoncepción Reversible de Acción Prolongada</p>
+                    <ul>
+                        <li>Implantes subdérmicos</li>
+                        <li>DIU</li>
+                    </ul>
+                    <p class="method-note">✅ No dependen del uso diario</p>
+                </div>
+
+                <div class="method-card">
+                    <div class="method-icon">🚨</div>
+                    <h3>Anticoncepción de Emergencia</h3>
+                    <ul>
+                        <li><strong>Pastilla</strong> - Hasta 5 días después</li>
+                        <li><strong>DIU de cobre</strong> - Hasta 7 días después</li>
+                    </ul>
+                    <p class="method-note important">⚠️ No es abortiva</p>
+                </div>
+
+                <div class="method-card">
+                    <div class="method-icon">🧬</div>
+                    <h3>Métodos Definitivos</h3>
+                    <ul>
+                        <li><strong>Vasectomía</strong> - Para hombres</li>
+                        <li><strong>Ligadura de trompas</strong> - Para mujeres</li>
+                    </ul>
+                    <p class="method-note">🔒 Permanente, no reversible</p>
+                </div>
+            </div>
+
+            <div class="double-protection">
+                <h3>💡 Doble Protección Recomendada</h3>
+                <p>Usar <strong>preservativo</strong> (previene ITS) + <strong>otro método anticonceptivo</strong> (previene embarazos) para máxima protección</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mitos y Realidades -->
+    <section id="mitos" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Mitos vs Realidades</h2>
+            <p class="section-subtitle">Desmontando creencias erróneas sobre salud sexual</p>
+            
+            <div class="myths-grid">
+                <div class="myth-card myth-false">
+                    <div class="myth-header">
+                        <span class="myth-label">MITO</span>
+                        <span class="truth-label">FALSO</span>
+                    </div>
+                    <p>"La pastilla del día después es abortiva"</p>
+                    <div class="truth-content">
+                        <strong>REALIDAD:</strong> La Anticoncepción de Emergencia no interrumpe un embarazo. Su mecanismo principal es inhibir o retrasar la ovulación.
+                    </div>
+                </div>
+
+                <div class="myth-card myth-false">
+                    <div class="myth-header">
+                        <span class="myth-label">MITO</span>
+                        <span class="truth-label">FALSO</span>
+                    </div>
+                    <p>"El 'coito interrumpido' es seguro"</p>
+                    <div class="truth-content">
+                        <strong>REALIDAD:</strong> Es un método de baja efectividad y no ofrece protección contra ITS.
+                    </div>
+                </div>
+
+                <div class="myth-card myth-false">
+                    <div class="myth-header">
+                        <span class="myth-label">MITO</span>
+                        <span class="truth-label">FALSO</span>
+                    </div>
+                    <p>"Los preservativos se rompen fácilmente"</p>
+                    <div class="truth-content">
+                        <strong>REALIDAD:</strong> El error humano es la principal causa de falla. Usados correctamente, son altamente efectivos.
+                    </div>
+                </div>
+
+                <div class="myth-card myth-partial">
+                    <div class="myth-header">
+                        <span class="myth-label">MITO</span>
+                        <span class="truth-label">PARCIAL</span>
+                    </div>
+                    <p>"Con pastillas no necesito preservativo"</p>
+                    <div class="truth-content">
+                        <strong>REALIDAD:</strong> Las pastillas previenen embarazos pero NO ITS. Se recomienda doble protección.
+                    </div>
+                </div>
+
+                <div class="myth-card myth-false">
+                    <div class="myth-header">
+                        <span class="myth-label">MITO</span>
+                        <span class="truth-label">FALSO</span>
+                    </div>
+                    <p>"El preservativo reduce el placer"</p>
+                    <div class="truth-content">
+                        <strong>REALIDAD:</strong> Estudios demuestran que no reduce el placer y permite relaciones más seguras y tranquilas.
+                    </div>
+                </div>
+
+                <div class="myth-card myth-false">
+                    <div class="myth-header">
+                        <span class="myth-label">MITO</span>
+                        <span class="truth-label">FALSO</span>
+                    </div>
+                    <p>"Solo las mujeres deben cuidarse"</p>
+                    <div class="truth-content">
+                        <strong>REALIDAD:</strong> La salud sexual es responsabilidad de todas las personas involucradas.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Masculinidades -->
+    <section id="masculinidades" class="section">
+        <div class="container">
+            <h2 class="section-title">Masculinidades y Salud Sexual</h2>
+            <p class="section-subtitle">Rompiendo estereotipos y promoviendo el cuidado responsable</p>
+            
+            <div class="masculinities-content">
+                <div class="masculinity-card">
+                    <h3>🚹 Barreras en el Cuidado</h3>
+                    <ul>
+                        <li>Mandatos de virilidad y rendimiento</li>
+                        <li>Creencia de que el preservativo reduce el placer</li>
+                        <li>Idea de que "interrumpe el momento"</li>
+                        <li>Percepción baja de riesgo en relaciones estables</li>
+                        <li>Factores estéticos y de confort</li>
+                    </ul>
+                </div>
+
+                <div class="masculinity-card">
+                    <h3>🏳️‍⚧️ Masculinidades Trans</h3>
+                    <ul>
+                        <li>7 de cada 10 evitan consultas por miedo a discriminación</li>
+                        <li>Barreras en acceso al sistema de salud</li>
+                        <li>Desconocimiento de prevención (ej: I=I - Indetectable = Intransmisible)</li>
+                        <li>Necesidad de capacitación en equipos de salud</li>
+                        <li>Falta de información específica para sus realidades</li>
+                    </ul>
+                </div>
+
+                <div class="masculinity-card">
+                    <h3>💡 ¿Qué podemos hacer?</h3>
+                    <ul>
+                        <li>Incorporar el preservativo al juego erótico</li>
+                        <li>Romper con mandatos de género tradicionales</li>
+                        <li>Promover la corresponsabilidad en el cuidado</li>
+                        <li>Exigir atención libre de discriminación</li>
+                        <li>Educar sobre diversidad e inclusión</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <h3>📊 Datos Importantes</h3>
+                <p>Según estudios, los principales motivos por los que los varones no usan preservativo incluyen: la idea de que interrumpe el momento, percepción de menor sensibilidad, y confianza excesiva en relaciones estables.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Derechos -->
+    <section id="derechos" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Tus Derechos Sexuales</h2>
+            <p class="section-subtitle">Conoce y ejerce tus derechos en salud sexual y reproductiva</p>
+            
+            <div class="rights-grid">
+                <div class="right-card">
+                    <div class="right-icon">📚</div>
+                    <h3>Derecho a la Información</h3>
+                    <p>Acceder a información clara, científica y accesible sobre salud sexual y reproductiva.</p>
+                </div>
+
+                <div class="right-card">
+                    <div class="right-icon">⚕️</div>
+                    <h3>Derecho a la Salud</h3>
+                    <p>Recibir atención en salud sexual y reproductiva sin discriminación ni barreras.</p>
+                </div>
+
+                <div class="right-card">
+                    <div class="right-icon">🔒</div>
+                    <h3>Derecho a la Privacidad</h3>
+                    <p>Confidencialidad absoluta en las consultas, tratamientos y historial médico.</p>
+                </div>
+
+                <div class="right-card">
+                    <div class="right-icon">🌈</div>
+                    <h3>Derecho a la Identidad</h3>
+                    <p>Ser reconocido y tratado según tu identidad de género autopercibida.</p>
+                </div>
+
+                <div class="right-card">
+                    <div class="right-icon">💊</div>
+                    <h3>Derecho a Métodos Anticonceptivos</h3>
+                    <p>Acceso gratuito a métodos anticonceptivos en el sistema de salud público.</p>
+                </div>
+
+                <div class="right-card">
+                    <div class="right-icon">🎓</div>
+                    <h3>Derecho a la Educación Sexual</h3>
+                    <p>Recibir educación sexual integral en todos los niveles educativos.</p>
+                </div>
+            </div>
+
+            <div class="legal-info">
+                <h3>📖 Marco Legal en Argentina</h3>
+                <p>Estos derechos están respaldados por leyes nacionales como:</p>
+                <ul>
+                    <li><strong>Ley 25.673</strong> - Creación del Programa Nacional de Salud Sexual y Procreación Responsable</li>
+                    <li><strong>Ley 26.130</strong> - Anticoncepción quirúrgica</li>
+                    <li><strong>Ley 26.743</strong> - Identidad de Género</li>
+                    <li><strong>Ley 26.150</strong> - Educación Sexual Integral</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recursos y Contacto -->
+    <section id="recursos" class="section resources">
+        <div class="container">
+            <h2 class="section-title">Recursos y Contacto</h2>
+            <p class="section-subtitle">Encuentra ayuda profesional y fuentes confiables de información</p>
+            
+            <div class="resources-grid">
+                <div class="resource-card">
+                    <h3>📞 Líneas de Ayuda</h3>
+                    <ul>
+                        <li><strong>Salud Sexual Nacional:</strong> 0800-222-3444</li>
+                        <li><strong>Fundación Huésped:</strong> 0800-222-4837</li>
+                        <li><strong>ATTTA Argentina:</strong> Redes sociales oficiales</li>
+                        <li><strong>Emergencias:</strong> 107 (SAME) / 911</li>
+                    </ul>
+                </div>
+
+                <div class="resource-card">
+                    <h3>📍 Dónde Acudir</h3>
+                    <ul>
+                        <li>Centros de salud barriales</li>
+                        <li>Hospitales públicos</li>
+                        <li>Consultorios de salud sexual</li>
+                        <li>ONGs especializadas</li>
+                        <li>Farmacias comunitarias</li>
+                    </ul>
+                </div>
+
+                <div class="resource-card">
+                    <h3>📚 Fuentes Confiables</h3>
+                    <ul>
+                        <li><a href="https://www.argentina.gob.ar/salud/salud-sexual" target="_blank">Dirección Nacional de Salud Sexual</a></li>
+                        <li><a href="https://www.huesped.org.ar" target="_blank">Fundación Huésped</a></li>
+                        <li><a href="https://www.atta.org.ar" target="_blank">ATTTA Argentina</a></li>
+                        <li><a href="https://www.argentina.gob.ar/salud" target="_blank">Ministerio de Salud de la Nación</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="emergency-info">
+                <h3>🚨 Anticoncepción de Emergencia</h3>
+                <p>Si tuviste una relación sexual sin protección:</p>
+                <ul>
+                    <li>Acude a un centro de salud dentro de las 72 horas (5 días máximo)</li>
+                    <li>La pastilla anticonceptiva de emergencia es gratuita en hospitales públicos</li>
+                    <li>También puedes colocar un DIU de cobre hasta 7 días después</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Salud Sexual</h3>
+                    <p>Información confiable y accesible para todas las personas</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Enlaces Rápidos</h3>
+                    <ul>
+                        <li><a href="#metodos">Métodos Anticonceptivos</a></li>
+                        <li><a href="#mitos">Mitos y Realidades</a></li>
+                        <li><a href="#derechos">Tus Derechos</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Recursos</h3>
+                    <ul>
+                        <li><a href="https://www.argentina.gob.ar/salud/salud-sexual" target="_blank">Salud Sexual Argentina</a></li>
+                        <li><a href="https://www.huesped.org.ar" target="_blank">Fundación Huésped</a></li>
+                        <li><a href="https://www.who.int/es/health-topics/sexual-health" target="_blank">OMS Salud Sexual</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Salud Sexual - Información para la Comunidad. Todos los derechos reservados.</p>
+                <p class="footer-note">Esta web es informativa. Consulta siempre con profesionales de la salud.</p>
+                <p class="credits">Pagina creada por Mauro Luna</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
